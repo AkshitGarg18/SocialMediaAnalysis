@@ -1,1 +1,1 @@
-# SocialMediaAnalysis
+# SocialAnalyticsFramework
